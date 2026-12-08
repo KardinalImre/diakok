@@ -1,0 +1,72 @@
+[
+    {
+        "név": { "keresztnév": "Anna", "vezetéknév": "Nagy" },
+        "telefonszám": "+36301234567",
+        "emailcím": "anna.nagy@example.com",
+        "zsebpénz": 5000,
+        "telefonTípus": "android"
+    },
+    {
+        "név": { "keresztnév": "Bence", "vezetéknév": "Kovács" },
+        "telefonszám": "+36304567890",
+        "emailcím": "bence.kovacs@example.com",
+        "zsebpénz": 7000,
+        "telefonTípus": "iphone"
+    },
+    {
+        "név": { "keresztnév": "Csenge", "vezetéknév": "Tóth" },
+        "telefonszám": "+36307894561",
+        "emailcím": "csenge.toth@example.com",
+        "zsebpénz": 4000,
+        "telefonTípus": "android"
+    },
+    {
+        "név": { "keresztnév": "Dávid", "vezetéknév": "Szabó" },
+        "telefonszám": "+36306543210",
+        "emailcím": "david.szabo@example.com",
+        "zsebpénz": 6000,
+        "telefonTípus": "iphone"
+    },
+    {
+        "név": { "keresztnév": "Eszter", "vezetéknév": "Horváth" },
+        "telefonszám": "+36309876543",
+        "emailcím": "eszter.horvath@example.com",
+        "zsebpénz": 8000,
+        "telefonTípus": "android"
+    },
+    {
+        "név": { "keresztnév": "Ferenc", "vezetéknév": "Varga" },
+        "telefonszám": "+36303214567",
+        "emailcím": "ferenc.varga@example.com",
+        "zsebpénz": 5500,
+        "telefonTípus": "iphone"
+    },
+    {
+        "név": { "keresztnév": "Gizella", "vezetéknév": "Kiss" },
+        "telefonszám": "+36307582931",
+        "emailcím": "gizella.kiss@example.com",
+        "zsebpénz": 4500,
+        "telefonTípus": "android"
+    },
+    {
+        "név": { "keresztnév": "Hunor", "vezetéknév": "Molnár" },
+        "telefonszám": "+36306589742",
+        "emailcím": "hunor.molnar@example.com",
+        "zsebpénz": 6500,
+        "telefonTípus": "iphone"
+    },
+    {
+        "név": { "keresztnév": "Ildikó", "vezetéknév": "Németh" },
+        "telefonszám": "+36301234567",
+        "emailcím": "ildiko.nemeth@example.com",
+        "zsebpénz": 7500,
+        "telefonTípus": "android"
+    },
+    {
+        "név": { "keresztnév": "János", "vezetéknév": "Kiss" },
+        "telefonszám": "+36306512345",
+        "emailcím": "janos.kiss@example.com",
+        "zsebpénz": 9000,
+        "telefonTípus": "iphone"
+    }
+]
